@@ -1,0 +1,17 @@
+{
+    "name": "Rahul Sharma",
+    "gender": "Male",
+    "year": 1990,
+    "month": 8,
+    "date": 15,
+    "hours": 10,
+    "minutes": 30,
+    "seconds": 0,
+    "latitude": 28.6139,
+    "longitude": 77.2090,
+    "timezone": 5.5,
+    "config": {
+        "observation_point": "topocentric",
+        "ayanamsha": "lahiri"
+    }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "category": "Memory",
+    "question": "Which of the following best describes your memory?",
+    "selectedOption": "Vata"
+  },
+  {
+    "category": "Concentration",
+    "question": "How easy is it for you to focus on something or someone for an extended period of time?",
+    "selectedOption": "Vata"
+  },
+  {
+    "category": "Changes to Plans",
+    "question": "How would you react if there was a sudden change in your schedule?",
+    "selectedOption": "Vata"
+  },
+  {
+    "category": "Appeal to change",
+    "question": "What is the main reason you may be convinced to change your mind about something?",
+    "selectedOption": "Vata"
+  },
+  {
+    "category": "Story-telling",
+    "question": "How do you tell stories about events or experiences in your life?",
+    "selectedOption": "Vata"
+  },
+  {
+    "category": "Style of work",
+    "question": "Which of the following best describes your style of work?",
+    "selectedOption": "Vata"
+  },
+  {
+    "category": "Learning",
+    "question": "Which of the following best describes how you learn a new concept?",
+    "selectedOption": "Kapha"
+  },
+  {
+    "category": "Dreams",
+    "question": "How often do you dream?",
+    "selectedOption": "Vata"
+  },
+  {
+    "category": "Reaction",
+    "question": "What is your first reaction to something new or strange?",
+    "selectedOption": "Pitta"
+  },
+  {
+    "category": "Leadership",
+    "question": "How do you tend to interact with a team or a group of people?",
+    "selectedOption": "Kapha"
+  },
+  {
+    "category": "Starting something new",
+    "question": "How easily do you start something new?",
+    "selectedOption": "Vata"
+  },
+  {
+    "category": "Planning",
+    "question": "How do you usually like to make plans?",
+    "selectedOption": "Pitta"
+  }
+]
